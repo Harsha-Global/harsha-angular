@@ -1,9 +1,10 @@
-import { Component } from '@angular/core';
+import { ChangeDetectionStrategy, Component } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { TruncatePipe } from '../truncate-pipe';
 import { TruncateImpurePipe } from '../truncate-impure-pipe';
 
 @Component({
+  changeDetection: ChangeDetectionStrategy.Eager,
   selector: 'app-pipes-demo-component',
   imports: [CommonModule, TruncatePipe, TruncateImpurePipe],
   templateUrl: './pipes-demo-component.html',

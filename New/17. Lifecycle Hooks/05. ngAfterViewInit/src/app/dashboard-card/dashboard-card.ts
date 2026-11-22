@@ -1,6 +1,7 @@
-import { AfterContentInit, Component, Input } from '@angular/core';
+import { ChangeDetectionStrategy, AfterContentInit, Component, Input } from '@angular/core';
 
 @Component({
+  changeDetection: ChangeDetectionStrategy.Eager,
   selector: 'app-dashboard-card',
   imports: [],
   templateUrl: './dashboard-card.html',

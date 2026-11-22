@@ -1,9 +1,10 @@
 import { JsonPipe } from '@angular/common';
-import { Component } from '@angular/core';
+import { ChangeDetectionStrategy, Component } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { NoSpacesDirective } from "./directives/no-spaces.directives";
 
 @Component({
+  changeDetection: ChangeDetectionStrategy.Eager,
   selector: 'app-root',
   imports: [FormsModule, JsonPipe, NoSpacesDirective],
   templateUrl: './app.html',

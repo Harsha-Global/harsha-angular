@@ -1,4 +1,4 @@
-import { AfterViewInit, Component, inject, OnInit, ViewChild } from '@angular/core';
+import { ChangeDetectionStrategy, AfterViewInit, Component, inject, OnInit, ViewChild } from '@angular/core';
 import { DatePipe } from '@angular/common';
 import { MatSortModule, MatSort } from '@angular/material/sort';
 import { MatTableDataSource, MatTableModule } from '@angular/material/table';
@@ -20,6 +20,7 @@ import { ConfirmDialog } from '../confirm-dialog/confirm-dialog';
 import { ApplicationSummary } from '../application-summary/application-summary';
 
 @Component({
+  changeDetection: ChangeDetectionStrategy.Eager,
   selector: 'app-applications',
   imports: [MatTableModule, DatePipe, MatSortModule,
     MatPaginatorModule, ReactiveFormsModule,

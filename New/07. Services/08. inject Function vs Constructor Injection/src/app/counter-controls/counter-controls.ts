@@ -1,7 +1,8 @@
-import { Component, inject } from '@angular/core';
+import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
 import { CounterService } from '../services/counter';
 
 @Component({
+  changeDetection: ChangeDetectionStrategy.Eager,
   selector: 'app-counter-controls',
   imports: [],
   templateUrl: './counter-controls.html',

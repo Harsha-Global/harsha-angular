@@ -1,7 +1,8 @@
-import { Component } from '@angular/core';
+import { ChangeDetectionStrategy, Component } from '@angular/core';
 import { LoggerService } from '../services/logger';
 
 @Component({
+  changeDetection: ChangeDetectionStrategy.Eager,
   selector: 'app-log-demo',
   imports: [],
   templateUrl: './log-demo.html',

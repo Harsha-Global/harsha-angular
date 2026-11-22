@@ -1,4 +1,4 @@
-import { Component, inject, OnInit } from '@angular/core';
+import { ChangeDetectionStrategy, Component, inject, OnInit } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 import { TasksService } from '../services/tasks-service';
@@ -23,6 +23,7 @@ export interface Task
 
 
 @Component({
+  changeDetection: ChangeDetectionStrategy.Eager,
   selector: 'app-task-manager',
   imports: [CommonModule, FormsModule, PriorityLabelPipe, StatusLabelPipe],
   templateUrl: './task-manager.html',

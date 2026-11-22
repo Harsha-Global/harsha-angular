@@ -1,4 +1,4 @@
-import { Component, inject, OnInit } from '@angular/core';
+import { ChangeDetectionStrategy, Component, inject, OnInit } from '@angular/core';
 import { DecimalPipe, DatePipe, CurrencyPipe } from '@angular/common';
 import { Subject } from 'rxjs';
 import { debounceTime, distinctUntilChanged } from 'rxjs/operators';
@@ -8,6 +8,7 @@ import { EmployeeService } from '../services/employee-service';
 import { Employee } from '../models/employee.model';
 
 @Component({
+  changeDetection: ChangeDetectionStrategy.Eager,
   selector: 'app-employee-list',
   imports: [DecimalPipe, DatePipe, CurrencyPipe, FormsModule],
   templateUrl: './employee-list.html',

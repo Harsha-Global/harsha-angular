@@ -1,4 +1,4 @@
-import { AfterViewInit, Component, inject, ViewChild } from '@angular/core';
+import { ChangeDetectionStrategy, AfterViewInit, Component, inject, ViewChild } from '@angular/core';
 import { DatePipe } from '@angular/common';
 import { MatSortModule, MatSort } from '@angular/material/sort';
 import { MatTableDataSource, MatTableModule } from '@angular/material/table';
@@ -7,6 +7,7 @@ import { MatPaginator, MatPaginatorModule } from '@angular/material/paginator';
 import { ApplicationService, JobApplication } from '../services/application-service';
 
 @Component({
+  changeDetection: ChangeDetectionStrategy.Eager,
   selector: 'app-applications',
   imports: [MatTableModule, DatePipe, MatSortModule,
     MatPaginatorModule

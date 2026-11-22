@@ -1,10 +1,11 @@
-import { Component, inject, OnInit } from '@angular/core';
+import { ChangeDetectionStrategy, Component, inject, OnInit } from '@angular/core';
 import { DecimalPipe, DatePipe } from '@angular/common';
 
 import { EmployeeService } from '../services/employee-service';
 import { Employee } from '../models/employee.model';
 
 @Component({
+  changeDetection: ChangeDetectionStrategy.Eager,
   selector: 'app-employee-list',
   imports: [DecimalPipe, DatePipe],
   templateUrl: './employee-list.html',

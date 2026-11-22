@@ -1,4 +1,4 @@
-import { AfterViewChecked, AfterViewInit, Component, ElementRef, inject, OnDestroy, OnInit, ViewChild } from '@angular/core';
+import { ChangeDetectionStrategy, AfterViewChecked, AfterViewInit, Component, ElementRef, inject, OnDestroy, OnInit, ViewChild } from '@angular/core';
 import { DatePipe } from '@angular/common';
 import { MatSortModule, MatSort } from '@angular/material/sort';
 import { MatTableDataSource, MatTableModule } from '@angular/material/table';
@@ -23,6 +23,7 @@ import { ApplicationSummary } from '../application-summary/application-summary';
 import { DashboardCard } from '../dashboard-card/dashboard-card';
 
 @Component({
+  changeDetection: ChangeDetectionStrategy.Eager,
   selector: 'app-applications',
   imports: [MatTableModule, DatePipe, MatSortModule,
     MatPaginatorModule, ReactiveFormsModule,
